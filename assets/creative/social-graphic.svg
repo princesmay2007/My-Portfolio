@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1125" width="900" height="1125" role="img" aria-labelledby="socialTitle socialDesc">
+  <title id="socialTitle">Social media graphic layout concept</title>
+  <desc id="socialDesc">A square social media post on a coral background with a cream card reading MAKE IDEAS VISIBLE in large black and coral type, with a lilac star tile and a small profile footer.</desc>
+
+  <defs>
+    <pattern id="socialDots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="2" fill="#17130f" opacity="0.1"/>
+    </pattern>
+  </defs>
+
+  <!-- Backdrop -->
+  <rect width="900" height="1125" fill="#ee5a3c"/>
+  <rect width="900" height="1125" fill="url(#socialDots)"/>
+  <circle cx="828" cy="255" r="140" fill="#c9b8f7" stroke="#17130f" stroke-width="5"/>
+  <rect x="720" y="820" width="180" height="180" rx="12" fill="#f2c94c" stroke="#17130f" stroke-width="5" transform="rotate(14 810 910)"/>
+  <path d="M102 900l9 27 27 9-27 9-9 27-9-27-27-9 27-9z" fill="#fbf7ef" stroke="#17130f" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="826" cy="1010" r="30" fill="none" stroke="#17130f" stroke-width="4" stroke-dasharray="3 9"/>
+
+  <!-- Header -->
+  <text x="48" y="64" font-family="'Courier New', monospace" font-size="13" letter-spacing="2" fill="#17130f">SOCIAL MEDIA GRAPHIC</text>
+  <text x="852" y="64" text-anchor="end" font-family="'Courier New', monospace" font-size="13" letter-spacing="1.5" fill="#17130f">LAYOUT / 2026</text>
+  <line x1="48" y1="84" x2="852" y2="84" stroke="#17130f" stroke-width="2.5"/>
+
+  <!-- Post shadow -->
+  <rect x="104" y="164" width="720" height="720" rx="20" fill="#17130f"/>
+
+  <!-- Square social post -->
+  <g transform="rotate(-1.5 450 524)">
+    <rect x="90" y="150" width="720" height="720" rx="20" fill="#fbf7ef" stroke="#17130f" stroke-width="6"/>
+    <rect x="112" y="172" width="676" height="676" rx="10" fill="none" stroke="#17130f" stroke-width="1.5" stroke-dasharray="4 9" opacity="0.32"/>
+
+    <!-- Post header -->
+    <circle cx="140" cy="202" r="6" fill="#ee5a3c" stroke="#17130f" stroke-width="2"/>
+    <text x="156" y="207" font-family="'Courier New', monospace" font-size="11" letter-spacing="1.6" fill="#17130f">NOTES ON DESIGN</text>
+    <text x="778" y="207" text-anchor="end" font-family="'Courier New', monospace" font-size="11" letter-spacing="1.4" fill="#17130f">01 / 03</text>
+    <line x1="130" y1="226" x2="770" y2="226" stroke="#17130f" stroke-width="2.5"/>
+
+    <!-- Headline -->
+    <text x="126" y="380" font-family="Arial, Helvetica, sans-serif" font-size="158" font-weight="900" letter-spacing="-10" fill="#17130f">MAKE</text>
+    <text x="126" y="515" font-family="Georgia, 'Times New Roman', serif" font-size="164" font-style="italic" font-weight="bold" letter-spacing="-8" fill="#cf4327">IDEAS</text>
+    <text x="126" y="640" font-family="Arial, Helvetica, sans-serif" font-size="110" font-weight="900" letter-spacing="-7" fill="#17130f">VISIBLE.</text>
+
+    <!-- Decorative tile -->
+    <g transform="rotate(8 704 356)">
+      <rect x="647" y="299" width="114" height="114" rx="12" fill="#c9b8f7" stroke="#17130f" stroke-width="4"/>
+      <path d="M704 319l8 25 25 8-25 8-8 25-8-25-25-8 25-8z" fill="#fbf7ef" stroke="#17130f" stroke-width="3.5" stroke-linejoin="round"/>
+    </g>
+    <path d="M702 640c25 16 30 42 10 55-17 11-41-1-41-20 0-17 16-31 34-26" fill="none" stroke="#17130f" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- Body copy -->
+    <text x="130" y="692" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#554a3e">A layout study about hierarchy, contrast, and saying</text>
+    <text x="130" y="714" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#554a3e">one thing clearly — even while people scroll.</text>
+
+    <!-- Post footer -->
+    <line x1="130" y1="760" x2="770" y2="760" stroke="#17130f" stroke-width="1.5" stroke-dasharray="3 7"/>
+    <circle cx="154" cy="812" r="25" fill="#ee5a3c" stroke="#17130f" stroke-width="3"/>
+    <text x="154" y="821" text-anchor="middle" font-family="Georgia, serif" font-size="23" font-style="italic" font-weight="bold" letter-spacing="-2" fill="#17130f">pm</text>
+    <text x="192" y="805" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#17130f">PRINCES MAY</text>
+    <text x="192" y="825" font-family="'Courier New', monospace" font-size="9" letter-spacing="0.8" fill="#554a3e">BSEMC · CREATIVE PRACTICE</text>
+
+    <rect x="596" y="790" width="174" height="40" rx="20" fill="#f2c94c" stroke="#17130f" stroke-width="2.5"/>
+    <text x="683" y="815" text-anchor="middle" font-family="'Courier New', monospace" font-size="10" letter-spacing="0.8" fill="#17130f">DESIGN NOTES →</text>
+  </g>
+
+  <!-- Sheet details -->
+  <line x1="48" y1="946" x2="852" y2="946" stroke="#17130f" stroke-width="2.5"/>
+  <text x="48" y="982" font-family="'Courier New', monospace" font-size="12" letter-spacing="1.8" fill="#17130f">SQUARE POST · 1080 × 1080</text>
+
+  <g>
+    <circle cx="62" cy="1020" r="14" fill="#ee5a3c" stroke="#17130f" stroke-width="2.5"/>
+    <circle cx="100" cy="1020" r="14" fill="#f2c94c" stroke="#17130f" stroke-width="2.5"/>
+    <circle cx="138" cy="1020" r="14" fill="#c9b8f7" stroke="#17130f" stroke-width="2.5"/>
+    <text x="166" y="1025" font-family="'Courier New', monospace" font-size="10" letter-spacing="1" fill="#17130f">CORAL / BUTTER / LILAC</text>
+  </g>
+
+  <text x="48" y="1082" font-family="'Courier New', monospace" font-size="12" letter-spacing="1.5" fill="#17130f">PRINCES MAY TAPANG · 2026</text>
+  <text x="852" y="1082" text-anchor="end" font-family="'Courier New', monospace" font-size="12" letter-spacing="1.5" fill="#17130f">DIGITAL CONTENT CONCEPT</text>
+</svg>

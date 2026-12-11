@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The personal portfolio of Princes May Tapang, a second-year BSEMC student at the State University of Northern Negros, exploring multimedia design, web development, and visual storytelling.">
+    <meta name="theme-color" content="#f5efe3">
+    <title>Princes May Tapang — BSEMC Student &amp; Multimedia Maker</title>
+
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Manrope:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="container nav-shell">
+            <a class="brand" href="#home" aria-label="Princes May Tapang — back to home">
+                <span class="brand-mark" aria-hidden="true">pm</span>
+                <span class="brand-text">
+                    <span class="brand-name">Princes May</span>
+                    <span class="brand-sub">Multimedia portfolio</span>
+                </span>
+            </a>
+
+            <nav class="site-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#works">Works</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <a class="nav-cta" href="#contact">
+                Let's talk
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+            </a>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- ========== HERO ========== -->
+        <section class="hero" id="home" aria-labelledby="hero-title">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow">
+                        <span class="eyebrow-dot" aria-hidden="true"></span>
+                        Hello, I'm a BSEMC student &amp; creative explorer
+                    </p>
+
+                    <h1 class="hero-title" id="hero-title">
+                        <span class="title-line">Princes May</span>
+                        <span class="title-line title-line--accent"><em>Tapang</em><span class="title-star" aria-hidden="true">✦</span></span>
+                    </h1>
+
+                    <p class="hero-tagline">
+                        Learning to turn ideas into digital experiences — through
+                        <strong>design</strong>, <strong>code</strong>, and visual storytelling.
+                    </p>
+
+                    <p class="hero-role">
+                        <span>BSEMC · 2nd Year</span>
+                        <span aria-hidden="true">/</span>
+                        <span>Section B</span>
+                    </p>
+
+                    <p class="hero-school">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.5 12 4l9 5.5M5 11v7m4-7v7m6-7v7m4-7v7M3 21h18"/></svg>
+                        State University of Northern Negros
+                    </p>
+
+                    <div class="hero-actions">
+                        <a class="btn btn--primary" href="#projects">
+                            Explore my projects
+                            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+                        </a>
+                        <a class="btn btn--ghost" href="#works">See creative works</a>
+                    </div>
+
+                    <p class="hero-note">
+                        <svg class="scribble-arrow" viewBox="0 0 80 46" aria-hidden="true"><path d="M3 8c16 26 35 28 56 20 8-3 12-8 15-15M64 8l11 5-4 12"/></svg>
+                        <span>Still learning. Always creating.</span>
+                    </p>
+                </div>
+
+                <div class="hero-art">
+                    <span class="hero-blob" aria-hidden="true"></span>
+                    <span class="hero-ring" aria-hidden="true"></span>
+
+                    <div class="art-sticker" aria-hidden="true">
+                        <span>design</span><span>✦</span><span>code</span><span>✦</span><span>story</span>
+                    </div>
+
+                    <figure class="portrait-card">
+                        <div class="portrait-frame">
+                            <img src="assets/profile/portrait.svg"
+                                 width="640" height="800"
+                                 alt="Stylized illustrated portrait of Princes May Tapang wearing headphones and a lilac top, surrounded by sparkles and a yellow background.">
+                        </div>
+                        <figcaption>
+                            <span class="handwritten">that's me!</span>
+                            <span class="portrait-label">BSEMC · 2nd yr</span>
+                        </figcaption>
+                    </figure>
+
+                    <div class="mini-window" aria-hidden="true">
+                        <div class="mini-window__bar">
+                            <span></span><span></span><span></span>
+                            <em>currently_learning.css</em>
+                        </div>
+                        <pre><code>html { curiosity: infinite; }
+css  { practice: daily; }
+me   { growth: in-progress; }</code></pre>
+                    </div>
+
+                    <svg class="stamp" viewBox="0 0 200 200" aria-hidden="true">
+                        <circle cx="100" cy="100" r="96" fill="#f2c94c" stroke="#17130f" stroke-width="2.5"/>
+                        <g class="stamp-ring">
+                            <defs>
+                                <path id="stamp-path" d="M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0"/>
+                            </defs>
+                            <text>
+                                <textPath href="#stamp-path" startOffset="0%">BSEMC STUDENT ✦ 2ND YEAR ✦ SECTION B ✦ </textPath>
+                            </text>
+                        </g>
+                        <g fill="#ee5a3c" stroke="#17130f" stroke-width="2">
+                            <path d="M100 74l6.4 19.6H126l-16 11.7 6.2 19.4-16.2-11.9-16.2 11.9 6.2-19.4-16-11.7h19.6z"/>
+                        </g>
+                    </svg>
+
+                    <span class="hero-flower" aria-hidden="true">
+                        <svg viewBox="0 0 100 100"><path d="M50 6c8 18 15 25 33 25-11 14-13 22-7 41-19-6-27-4-41 7-1-20-6-27-22-35 17-8 23-14 27-33 8 12 15 17 33 20z" fill="#c9b8f7" stroke="#17130f" stroke-width="2"/></svg>
+                    </span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== TICKER ========== -->
+        <div class="ticker" aria-hidden="true">
+            <div class="ticker-track">
+                <div class="ticker-group">
+                    <span>Multimedia design</span><i>✦</i>
+                    <span>Web &amp; code</span><i>✦</i>
+                    <span>Graphic design</span><i>✦</i>
+                    <span>Digital illustration</span><i>✦</i>
+                    <span>Game concepts</span><i>✦</i>
+                    <span>Creative storytelling</span><i>✦</i>
+                </div>
+                <div class="ticker-group">
+                    <span>Multimedia design</span><i>✦</i>
+                    <span>Web &amp; code</span><i>✦</i>
+                    <span>Graphic design</span><i>✦</i>
+                    <span>Digital illustration</span><i>✦</i>
+                    <span>Game concepts</span><i>✦</i>
+                    <span>Creative storytelling</span><i>✦</i>
+                </div>
+            </div>
+            <p class="visually-hidden">Areas of interest: multimedia design, web and code, graphic design, digital illustration, game concepts, and creative storytelling.</p>
+        </div>
+
+        <!-- ========== ABOUT ========== -->
+        <section class="section about" id="about" aria-labelledby="about-title">
+            <span class="section-index" aria-hidden="true">01</span>
+            <div class="container">
+                <header class="section-head">
+                    <p class="section-kicker">01 — About me</p>
+                    <h2 class="section-title" id="about-title">
+                        A curious beginner with a <em>maker's</em> mindset.
+                    </h2>
+                </header>
+
+                <div class="about-grid">
+                    <div class="about-copy">
+                        <p class="lead">
+                            I'm Princes May Tapang, a second-year Entertainment and Multimedia Computing
+                            student at the State University of Northern Negros, exploring the creative
+                            and technical sides of multimedia.
+                        </p>
+                        <p>
+                            I enjoy the process of turning a rough idea into something you can see, click,
+                            or read. Right now, that means practicing layouts in Canva, building simple
+                            pages with HTML and CSS, editing short videos in CapCut, and experimenting
+                            with digital illustration. I like work that feels clear, expressive, and a
+                            little bit playful.
+                        </p>
+                        <p>
+                            I'm still at the beginning — and that's the part I enjoy. Every project is a
+                            chance to learn a new tool, make better design choices, and get a little closer
+                            to the multimedia artist and developer I want to become.
+                        </p>
+
+                        <blockquote class="pull-quote">
+                            <p>Keep learning, keep making, and make each project better than the last.</p>
+                        </blockquote>
+                    </div>
+
+                    <aside class="id-card" aria-label="Quick profile">
+                        <span class="tape" aria-hidden="true"></span>
+                        <div class="id-card__top">
+                            <span class="id-mark" aria-hidden="true">pmt</span>
+                            <div>
+                                <p class="mono-label">Student creative</p>
+                                <p class="id-status"><span aria-hidden="true"></span> Learning in progress</p>
+                            </div>
+                        </div>
+
+                        <dl class="id-list">
+                            <div>
+                                <dt>Full name</dt>
+                                <dd>Princes May Tapang</dd>
+                            </div>
+                            <div>
+                                <dt>Program</dt>
+                                <dd>BS in Entertainment and Multimedia Computing</dd>
+                            </div>
+                            <div>
+                                <dt>Year level</dt>
+                                <dd>2nd Year · Section B</dd>
+                            </div>
+                            <div>
+                                <dt>School</dt>
+                                <dd>State University of Northern Negros</dd>
+                            </div>
+                            <div>
+                                <dt>Creative focus</dt>
+                                <dd>Multimedia design, web &amp; visual storytelling</dd>
+                            </div>
+                        </dl>
+
+                        <div class="id-card__foot">
+                            <span class="handwritten">open to new ideas</span>
+                            <span class="barcode" aria-hidden="true"></span>
+                        </div>
+                    </aside>
+                </div>
+
+                <div class="interests">
+                    <div class="interests-head">
+                        <p class="section-kicker">Currently drawn to</p>
+                        <h3>Six directions, one creative practice.</h3>
+                    </div>
+                    <ul class="chips">
+                        <li class="chip chip--lilac"><span aria-hidden="true">✦</span> Multimedia design &amp; content</li>
+                        <li class="chip chip--butter"><span aria-hidden="true">✦</span> Web design &amp; development</li>
+                        <li class="chip"><span aria-hidden="true">✦</span> Graphic design &amp; visual communication</li>
+                        <li class="chip chip--sage"><span aria-hidden="true">✦</span> Game development &amp; interactive media</li>
+                        <li class="chip chip--lilac"><span aria-hidden="true">✦</span> Digital illustration &amp; storytelling</li>
+                        <li class="chip chip--butter"><span aria-hidden="true">✦</span> Animation &amp; multimedia production</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== SKILLS ========== -->
+        <section class="section skills" id="skills" aria-labelledby="skills-title">
+            <span class="section-index" aria-hidden="true">02</span>
+            <div class="container">
+                <header class="section-head section-head--split">
+                    <div>
+                        <p class="section-kicker">02 — Skills &amp; tools</p>
+                        <h2 class="section-title" id="skills-title">
+                            Building a toolkit, one <em>small win</em> at a time.
+                        </h2>
+                    </div>
+                    <p class="section-intro">
+                        These are my honest, current levels. I'm not an expert yet — I'm practicing,
+                        asking questions, and getting more comfortable every semester.
+                    </p>
+                </header>
+
+                <div class="skills-grid">
+                    <article class="skill-card">
+                        <header class="skill-card__head">
+                            <div>
+                                <p class="mono-label">The visual side</p>
+                                <h3>Creative skills</h3>
+                            </div>
+                            <span class="skill-icon skill-icon--lilac" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.4 6 .9-4.4 4.3 1.1 6-5.3-2.9-5.3 2.9 1.1-6L3.4 9.3l6-.9z"/></svg>
+                            </span>
+                        </header>
+                        <ul class="skill-list">
+                            <li>
+                                <span class="skill-name">Graphic design &amp; layout composition</span>
+                                <span class="level level--practicing">Practicing</span>
+                            </li>
+                            <li>
+                                <span class="skill-name">Photo editing &amp; digital content creation</span>
+                                <span class="level level--getting">Getting started</span>
+                            </li>
+                            <li>
+                                <span class="skill-name">Visual storytelling</span>
+                                <span class="level level--exploring">Exploring</span>
+                            </li>
+                            <li>
+                                <span class="skill-name">Digital illustration</span>
+                                <span class="level level--exploring">Exploring</span>
+                            </li>
+                            <li>
+                                <span class="skill-name">Creative thinking &amp; problem-solving</span>
+                                <span class="level level--practicing">Practicing</span>
+                            </li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-card">
+                        <header class="skill-card__head">
+                            <div>
+                                <p class="mono-label">The technical side</p>
+                                <h3>Technical skills</h3>
+                            </div>
+                            <span class="skill-icon skill-icon--coral" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="M8 6l-4 6 4 6M16 6l4 6-4 6M13.5 4l-3 16"/></svg>
+                            </span>
+                        </header>
+                        <ul class="skill-list">
+                            <li>
+                                <span class="skill-name">HTML structure</span>
+                                <span class="level level--building">Building confidence</span>
+                            </li>
+                            <li>
+                                <span class="skill-name">CSS styling &amp; layouts</span>
+                                <span class="level level--building">Building confidence</span>
+                            </li>
+                            <li>
+                                <span class="skill-name">Programming &amp; coding concepts</span>
+                                <span class="level level--getting">Getting started</span>
+                            </li>
+                            <li>
+                                <span class="skill-name">Responsive design</span>
+                                <span class="level level--exploring">Exploring</span>
+                            </li>
+                            <li>
+                                <span class="skill-name">Learning new tools &amp; technologies</span>
+                                <span class="level level--ongoing">Always learning</span>
+                            </li>
+                        </ul>
+                    </article>
+                </div>
+
+                <div class="tools">
+                    <div class="tools-head">
+                        <div>
+                            <p class="section-kicker">In my kit</p>
+                            <h3>Tools I actually use.</h3>
+                        </div>
+                        <p>Simple, familiar tools — and room to grow into more.</p>
+                    </div>
+
+                    <ul class="tool-grid">
+                        <li class="tool-card">
+                            <span class="tool-icon tool-icon--vscode" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="M8 7l-4 5 4 5M16 7l4 5-4 5M13 5l-2 14"/></svg>
+                            </span>
+                            <h4>Visual Studio Code</h4>
+                            <p>Writing and testing HTML &amp; CSS.</p>
+                        </li>
+                        <li class="tool-card">
+                            <span class="tool-icon tool-icon--canva" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M15.5 9.2a4 4 0 1 0 .2 5.6"/></svg>
+                            </span>
+                            <h4>Canva</h4>
+                            <p>Graphics, layouts, and presentations.</p>
+                        </li>
+                        <li class="tool-card">
+                            <span class="tool-icon tool-icon--capcut" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/><path d="M4 5v14"/></svg>
+                            </span>
+                            <h4>CapCut</h4>
+                            <p>Simple video edits and clips.</p>
+                        </li>
+                        <li class="tool-card">
+                            <span class="tool-icon tool-icon--ppt" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="M7 20V4h6a5 5 0 0 1 0 10H7M7 14h6"/></svg>
+                            </span>
+                            <h4>Microsoft PowerPoint</h4>
+                            <p>Decks and visual storytelling.</p>
+                        </li>
+                        <li class="tool-card">
+                            <span class="tool-icon tool-icon--docs" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h5M9 12h6M9 16h6"/></svg>
+                            </span>
+                            <h4>Google Docs</h4>
+                            <p>Notes, drafts, and documentation.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== PROJECTS ========== -->
+        <section class="section projects" id="projects" aria-labelledby="projects-title">
+            <span class="section-index" aria-hidden="true">03</span>
+            <div class="container">
+                <header class="section-head section-head--split">
+                    <div>
+                        <p class="section-kicker">03 — Selected projects</p>
+                        <h2 class="section-title" id="projects-title">
+                            From idea to <em>artifact.</em>
+                        </h2>
+                    </div>
+                    <p class="section-intro">
+                        Two projects that show where I am right now — the thinking, the making,
+                        and the lessons left to learn.
+                    </p>
+                </header>
+
+                <article class="project">
+                    <figure class="project-media">
+                        <img src="assets/projects/portfolio-mockup.svg"
+                             width="1200" height="900"
+                             alt="Illustrated browser window preview of the portfolio website, showing a cream and coral hero section with a portrait card.">
+                        <figcaption>Interface preview · the site you're viewing</figcaption>
+                    </figure>
+
+                    <div class="project-body">
+                        <div class="project-heading">
+                            <span class="project-number" aria-hidden="true">01</span>
+                            <p class="project-category">Web design &amp; development</p>
+                        </div>
+                        <h3>Personal Portfolio Website</h3>
+                        <p class="project-desc">
+                            A personal portfolio built to introduce myself, collect my interests, and
+                            give my creative work a home. I focused on a clear structure, a friendly
+                            visual style, and a layout that works on both desktop and mobile.
+                        </p>
+                        <p class="project-desc">
+                            This site is the project — and it will keep growing as I learn.
+                        </p>
+
+                        <dl class="project-meta">
+                            <div>
+                                <dt>My role</dt>
+                                <dd>Design &amp; front-end build</dd>
+                            </div>
+                            <div>
+                                <dt>Year</dt>
+                                <dd>2026</dd>
+                            </div>
+                            <div>
+                                <dt>Tools</dt>
+                                <dd>HTML · CSS · VS Code</dd>
+                            </div>
+                            <div>
+                                <dt>Status</dt>
+                                <dd><span class="status-dot" aria-hidden="true"></span> Ongoing</dd>
+                            </div>
+                        </dl>
+
+                        <a class="project-link" href="index.html">
+                            Explore the live page
+                            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="project project--reverse">
+                    <figure class="project-media">
+                        <img src="assets/projects/presentation-mockup.svg"
+                             width="1200" height="900"
+                             alt="Illustrated slide deck preview with a bold MAKE IT MATTER headline, coral and lilac shapes, and supporting presentation notes.">
+                        <figcaption>Slide preview · multimedia presentation</figcaption>
+                    </figure>
+
+                    <div class="project-body">
+                        <div class="project-heading">
+                            <span class="project-number" aria-hidden="true">02</span>
+                            <p class="project-category">Multimedia &amp; visual communication</p>
+                        </div>
+                        <h3>Multimedia Digital Presentation</h3>
+                        <p class="project-desc">
+                            An academic presentation that combines text, imagery, color, and pacing
+                            to make information easier to understand and more engaging to look at.
+                            I planned the content flow, chose the visual direction, and built the
+                            slides to keep the message clear.
+                        </p>
+
+                        <dl class="project-meta">
+                            <div>
+                                <dt>My role</dt>
+                                <dd>Content planning &amp; visual design</dd>
+                            </div>
+                            <div>
+                                <dt>Year</dt>
+                                <dd>2026</dd>
+                            </div>
+                            <div>
+                                <dt>Tools</dt>
+                                <dd>Canva · PowerPoint</dd>
+                            </div>
+                            <div>
+                                <dt>Status</dt>
+                                <dd><span class="status-dot status-dot--butter" aria-hidden="true"></span> Academic project</dd>
+                            </div>
+                        </dl>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ========== CREATIVE WORKS ========== -->
+        <section class="section works" id="works" aria-labelledby="works-title">
+            <span class="section-index" aria-hidden="true">04</span>
+            <div class="container">
+                <header class="section-head section-head--split">
+                    <div>
+                        <p class="section-kicker">04 — Creative works</p>
+                        <h2 class="section-title" id="works-title">
+                            The <em>playground</em> pieces.
+                        </h2>
+                    </div>
+                    <p class="section-intro">
+                        Three small explorations in identity, type, and composition — where I get
+                        to experiment with how things look and feel.
+                    </p>
+                </header>
+
+                <div class="works-grid">
+                    <article class="work-card">
+                        <figure class="work-visual work-visual--lilac">
+                            <img src="assets/creative/logo-design.svg"
+                                 width="900" height="1125"
+                                 alt="Logo presentation sheet with a round PM monogram seal, an icon tile, and a wordmark on a lilac background.">
+                        </figure>
+                        <div class="work-body">
+                            <p class="work-meta">Branding &amp; visual identity</p>
+                            <h3>Personal Logo Design</h3>
+                            <p>
+                                An original monogram concept built to give my work a recognizable
+                                mark — simple enough to work small, expressive enough to feel like me.
+                            </p>
+                            <dl class="work-details">
+                                <div><dt>Tool</dt><dd>Canva</dd></div>
+                                <div><dt>Year</dt><dd>2026</dd></div>
+                                <div><dt>Type</dt><dd>Concept</dd></div>
+                            </dl>
+                        </div>
+                    </article>
+
+                    <article class="work-card">
+                        <figure class="work-visual work-visual--butter">
+                            <img src="assets/creative/poster-design.svg"
+                                 width="900" height="1125"
+                                 alt="Typographic poster with the words MAKE IT MATTER in large black and cream type, a coral banner, and a lilac circle on a yellow background.">
+                        </figure>
+                        <div class="work-body">
+                            <p class="work-meta">Poster &amp; typography</p>
+                            <h3>Digital Poster Design</h3>
+                            <p>
+                                A type-led poster study exploring scale, contrast, and color. The goal
+                                was to make one message land quickly and stay in view a little longer.
+                            </p>
+                            <dl class="work-details">
+                                <div><dt>Tool</dt><dd>Canva</dd></div>
+                                <div><dt>Year</dt><dd>2026</dd></div>
+                                <div><dt>Type</dt><dd>Concept</dd></div>
+                            </dl>
+                        </div>
+                    </article>
+
+                    <article class="work-card">
+                        <figure class="work-visual work-visual--coral">
+                            <img src="assets/creative/social-graphic.svg"
+                                 width="900" height="1125"
+                                 alt="Social media graphic concept with a large cream card reading Make Ideas Visible, set against a coral background with lilac and butter shapes.">
+                        </figure>
+                        <div class="work-body">
+                            <p class="work-meta">Social media &amp; layout</p>
+                            <h3>Social Media Graphic Layout</h3>
+                            <p>
+                                A square-format layout concept balancing type, negative space, and
+                                graphic shapes for a clear, scroll-stopping message.
+                            </p>
+                            <dl class="work-details">
+                                <div><dt>Tool</dt><dd>Canva</dd></div>
+                                <div><dt>Year</dt><dd>2026</dd></div>
+                                <div><dt>Type</dt><dd>Concept</dd></div>
+                            </dl>
+                        </div>
+                    </article>
+                </div>
+
+                <p class="works-note">
+                    <span aria-hidden="true">✳</span>
+                    Preview artboards are original concept pieces developed for this portfolio with
+                    AI-assisted production, then reviewed and chosen by me.
+                </p>
+            </div>
+        </section>
+
+        <!-- ========== CONTACT ========== -->
+        <section class="section contact" id="contact" aria-labelledby="contact-title">
+            <span class="contact-star contact-star--one" aria-hidden="true">✦</span>
+            <span class="contact-star contact-star--two" aria-hidden="true">✦</span>
+            <div class="container contact-inner">
+                <p class="section-kicker">05 — Contact</p>
+                <h2 class="section-title" id="contact-title">
+                    Let's make something <em>worth sharing.</em>
+                </h2>
+                <p class="contact-intro">
+                    I'm open to learning opportunities, creative collaborations, and feedback that
+                    helps me grow. The best way to reach me is by call or text.
+                </p>
+
+                <div class="contact-grid">
+                    <a class="contact-card contact-card--primary" href="tel:+639648994848">
+                        <span class="contact-label">Call or text</span>
+                        <strong class="contact-value">0964 899 4848</strong>
+                        <span class="contact-sub">Professional contact number</span>
+                        <span class="contact-arrow" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M4 20 20 4M8 4h12v12"/></svg>
+                        </span>
+                    </a>
+
+                    <div class="contact-card">
+                        <span class="contact-label">School</span>
+                        <strong class="contact-value contact-value--small">State University of Northern Negros</strong>
+                        <span class="contact-sub">BSEMC · 2nd Year, Section B</span>
+                    </div>
+
+                    <div class="contact-card">
+                        <span class="contact-label">Portfolio</span>
+                        <strong class="contact-value contact-value--small">You're already here.</strong>
+                        <span class="contact-sub">This site grows with every new project.</span>
+                    </div>
+                </div>
+
+                <span class="contact-sticker handwritten" aria-hidden="true">open to learn &amp; collaborate</span>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <a class="brand brand--footer" href="#home">
+                    <span class="brand-mark" aria-hidden="true">pm</span>
+                    <span class="brand-text">
+                        <span class="brand-name">Princes May Tapang</span>
+                        <span class="brand-sub">BSEMC student · multimedia maker</span>
+                    </span>
+                </a>
+
+                <nav class="footer-nav" aria-label="Footer navigation">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#works">Works</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Princes May Tapang. All rights reserved.</p>
+                <a class="back-top" href="#home">
+                    Back to top
+                    <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 16V4M5 9l5-5 5 5"/></svg>
+                </a>
+            </div>
+
+            <p class="credits">
+                Built with HTML, CSS &amp; curiosity. Typefaces: Fraunces, Manrope, Space Mono, and Caveat
+                via <a href="https://fonts.google.com" rel="noopener">Google Fonts</a> (SIL Open Font License).
+                Illustrations and design previews are original concept artwork developed for this portfolio
+                with AI-assisted production.
+            </p>
+        </div>
+    </footer>
+</body>
+</html>

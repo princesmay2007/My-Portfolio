@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1125" width="900" height="1125" role="img" aria-labelledby="posterTitle posterDesc">
+  <title id="posterTitle">Make It Matter digital poster</title>
+  <desc id="posterDesc">A bold typographic poster on a yellow background with MAKE IT MATTER stacked in heavy black and cream lettering, a coral banner, a lilac circle, and design notes.</desc>
+
+  <defs>
+    <pattern id="posterDots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="2.1" fill="#17130f" opacity="0.11"/>
+    </pattern>
+  </defs>
+
+  <!-- Poster background -->
+  <rect width="900" height="1125" fill="#f2c94c"/>
+  <rect width="900" height="1125" fill="url(#posterDots)"/>
+
+  <!-- Decorative geometry -->
+  <circle cx="724" cy="336" r="212" fill="#c9b8f7" stroke="#17130f" stroke-width="6"/>
+  <circle cx="724" cy="336" r="176" fill="none" stroke="#17130f" stroke-width="2.5" stroke-dasharray="3 12"/>
+  <path d="M724 244l22 68 70 24-70 24-22 68-22-68-70-24 70-24z" fill="#ee5a3c" stroke="#17130f" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="724" cy="336" r="14" fill="#f2c94c" stroke="#17130f" stroke-width="4"/>
+  <path d="M70 595c26-38 55-39 72-8 14 27 46 30 66 4 15-20 38-22 55-3" fill="none" stroke="#17130f" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="818" cy="746" r="42" fill="none" stroke="#17130f" stroke-width="4" stroke-dasharray="3 10"/>
+
+  <!-- Header -->
+  <text x="48" y="64" font-family="'Courier New', monospace" font-size="13" letter-spacing="2" fill="#17130f">A STUDY IN TYPE &amp; COLOR</text>
+  <text x="852" y="64" text-anchor="end" font-family="'Courier New', monospace" font-size="13" letter-spacing="1.5" fill="#17130f">POSTER / 2026</text>
+  <line x1="48" y1="84" x2="852" y2="84" stroke="#17130f" stroke-width="2.5"/>
+
+  <!-- MAKE -->
+  <text x="42" y="330" font-family="Arial, Helvetica, sans-serif" font-size="208" font-weight="900" letter-spacing="-13" fill="#17130f">MAKE</text>
+  <path d="M786 246l8 24 24 8-24 8-8 24-8-24-24-8 24-8z" fill="#fbf7ef" stroke="#17130f" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Coral banner + IT -->
+  <g transform="rotate(-4 335 470)">
+    <rect x="26" y="368" width="642" height="214" rx="8" fill="#ee5a3c" stroke="#17130f" stroke-width="6"/>
+    <text x="58" y="532" font-family="Georgia, 'Times New Roman', serif" font-size="214" font-style="italic" font-weight="bold" letter-spacing="-8" fill="#17130f">IT</text>
+    <text x="57" y="525" font-family="Georgia, 'Times New Roman', serif" font-size="214" font-style="italic" font-weight="bold" letter-spacing="-8" fill="#fbf7ef">IT</text>
+    <text x="560" y="468" text-anchor="end" font-family="'Courier New', monospace" font-size="13" letter-spacing="2" fill="#fbf7ef">SAY IT</text>
+    <text x="560" y="495" text-anchor="end" font-family="'Courier New', monospace" font-size="13" letter-spacing="2" fill="#fbf7ef">SHOW IT</text>
+    <path d="M560 515h-96" stroke="#f2c94c" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- MATTER. -->
+  <text x="42" y="790" font-family="Arial, Helvetica, sans-serif" font-size="152" font-weight="900" letter-spacing="-10" fill="#17130f">MATTER.</text>
+
+  <!-- Supporting copy -->
+  <line x1="48" y1="866" x2="852" y2="866" stroke="#17130f" stroke-width="2.5"/>
+  <text x="48" y="912" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#17130f">A poster about turning quiet ideas into loud, useful,</text>
+  <text x="48" y="940" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#17130f">beautifully made things. Bold type, warm color,</text>
+  <text x="48" y="968" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#17130f">and just enough contrast to make you look twice.</text>
+
+  <g font-family="'Courier New', monospace" font-size="12" letter-spacing="2.5" fill="#17130f">
+    <text x="650" y="904">✦ TYPE</text>
+    <text x="650" y="936">✦ COLOR</text>
+    <text x="650" y="968">✦ STORY</text>
+  </g>
+
+  <!-- Footer -->
+  <line x1="48" y1="1040" x2="852" y2="1040" stroke="#17130f" stroke-width="2.5"/>
+  <text x="48" y="1082" font-family="'Courier New', monospace" font-size="13" letter-spacing="2" fill="#17130f">PRINCES MAY TAPANG</text>
+  <text x="852" y="1082" text-anchor="end" font-family="'Courier New', monospace" font-size="13" letter-spacing="2" fill="#17130f">DIGITAL POSTER · 2026</text>
+</svg>

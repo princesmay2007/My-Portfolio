@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#ee5a3c" stroke="#17130f" stroke-width="3"/>
+  <text x="32" y="45" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-style="italic" font-weight="bold" letter-spacing="-3" fill="#17130f">pm</text>
+  <path d="M50 12l2.2 6.8L59 21l-6.8 2.2L50 30l-2.2-6.8L41 21l6.8-2.2z" fill="#f2c94c" stroke="#17130f" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>
